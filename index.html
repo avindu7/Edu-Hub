@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>edu-hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hud-grid-background"></div>
+  <div class="glow-orb-purple"></div>
+  <div class="glow-orb-cyan"></div>
+
+  <div class="app-layout">
+    
+    <aside class="sidebar-panel">
+      <div class="brand-container">
+        <div class="logo-text">EDU-HUB</div>
+        <div class="system-status">Advanced Education</div>
+      </div>
+
+      <div id="profile" class="profile-terminal-card">
+        <div class="avatar-hotspot">
+          <img id="profile-img" src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400&auto=format&fit=crop" alt="Profile Avatar">
+          <label class="btn-liquid-glass btn-xs upload-avatar-trigger">
+            LOAD AVATAR
+            <input type="file" id="upload-avatar" accept="image/*" hidden>
+          </label>
+        </div>
+        <div class="profile-strings">
+          <h3 contenteditable="true" id="profile-name" spellcheck="false">GHOST_USER</h3>
+          <p contenteditable="true" id="profile-bio" spellcheck="false">Deep Network Analyst. Security Clearance Level 04. Binary Object Store active across all channels.</p>
+          <button id="save-profile" class="btn-liquid-glass btn-sm btn-full">SAVE PROFILE DATA</button>
+        </div>
+      </div>
+      
+      <nav class="sidebar-links">
+        <a href="#papers" class="side-link"><span class="num-prefix">01 //</span> PAPERS Page</a>
+        <a href="#videos" class="side-link"><span class="num-prefix">02 //</span> VIDEO Page</a>
+        <a href="#images" class="side-link"><span class="num-prefix">03 //</span> IMAGES Page</a>
+      </nav>
+    </aside>
+
+    <main class="main-workspace">
+      
+      <header class="workspace-header">
+        <div>
+          <h1>WORKING SECTIONS</h1>
+          <p class="sub-path">Papers / Videos / Images </p>
+        </div>
+        <div class="mode-tag">Edu - Hub </div>
+      </header>
+
+      <section id="papers" class="matrix-card-section">
+        <div class="section-top-bar">
+          <div class="title-group">
+            <span class="index-num">01/</span>
+            <h2>Papers & Ducuments</h2>
+          </div>
+          <label class="btn-liquid-glass">
+            UPLOAD NEW PAPER
+            <input type="file" id="upload-paper" accept=".pdf,.doc,.docx,.txt" hidden>
+          </label>
+        </div>
+        <div id="papers-container" class="elements-flex-grid">
+          <p class="console-empty-msg">No document data segments registered locally.</p>
+        </div>
+      </section>
+
+      <section id="videos" class="matrix-card-section">
+        <div class="section-top-bar">
+          <div class="title-group">
+            <span class="index-num">02/</span>
+            <h2>Video Recordings</h2>
+          </div>
+          <label class="btn-liquid-glass">
+            UPLOAD NEW VIDEO
+            <input type="file" id="upload-video" accept="video/*" hidden>
+          </label>
+        </div>
+        <div id="videos-container" class="elements-flex-grid">
+          <p class="console-empty-msg">No visual video streams routed into terminal.</p>
+        </div>
+      </section>
+
+      <section id="images" class="matrix-card-section">
+        <div class="section-top-bar">
+          <div class="title-group">
+            <span class="index-num">03/</span>
+            <h2>IMAGES</h2>
+          </div>
+          <label class="btn-liquid-glass">
+            UPLOAD NEW IMAGE
+            <input type="file" id="upload-image" accept="image/*" hidden>
+          </label>
+        </div>
+        <div id="images-container" class="elements-flex-grid">
+          <p class="console-empty-msg">No graphic map nodes injected into matrix array.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
